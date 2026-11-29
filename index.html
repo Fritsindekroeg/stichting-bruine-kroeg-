@@ -303,7 +303,7 @@ footer {
 </div>
 
 <div class="site-search">
-  <label for="site-search-input">Zoek een stad of bruine kroeg</label>
+  <label for="site-search-input">Zoek een stad of bruine kroeg <span id="homepage-cafeteller" style="font-size:0.85em; font-weight:400; white-space:nowrap; opacity:0.8;" aria-live="polite" hidden></span></label>
   <div class="site-search-row">
     <input
       type="search"
@@ -459,5 +459,24 @@ footer {
 </script>
 
 
+<script>
+(function () {
+  var teller = document.getElementById("homepage-cafeteller");
+  if (!teller) return;
+  fetch("data/cafes.json", {cache: "no-store"})
+    .then(function (response) {
+      if (!response.ok) throw new Error("Cafélijst niet beschikbaar");
+      return response.json();
+    })
+    .then(function (cafes) {
+      if (!Array.isArray(cafes)) return;
+      teller.textContent = "· " + cafes.length + (cafes.length === 1 ? " café" : " cafés");
+      teller.hidden = false;
+    })
+    .catch(function () {
+      // Laat de zoekbalk intact zonder een verouderd aantal te tonen.
+    });
+})();
+</script>
 </body>
 </html>
