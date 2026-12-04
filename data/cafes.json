@@ -1439,5 +1439,31 @@
     "notes": [
       "4 december 2026: op verzoek van Frits toegevoegd; bronnen gecontroleerd, kaartpunt op BAG-adres via PDOK. Geen foto aangeleverd."
     ]
+  },
+  {
+    "id": "de-minnaar",
+    "name": "Café de Minnaar van de Rozenstraat",
+    "city": "Groningen",
+    "province": "Groningen",
+    "address": "Kleine Rozenstraat 64",
+    "since": null,
+    "description": "Café de Minnaar van de Rozenstraat is een buurtcafé in de Hortusbuurt, vlak bij het Noorderplantsoen. Er is bediening aan tafel, een spelletjeskast en een terras onder de lindebomen. Het café organiseert onder meer pubquizzen, klaverjasavonden en livemuziek.\n\nDe locatie heeft een lange horecageschiedenis: in 1890 stond Renske Bart op nummer 66 geregistreerd als tapster. In 1929 werd het naastgelegen pand op nummer 64 bij het café getrokken. Later heette de zaak De Bascule. Floris en Larissa namen De Minnaar in oktober 2020 over.",
+    "photo": null,
+    "coords": [
+      53.22283178,
+      6.55940449
+    ],
+    "website": "https://www.deminnaar.nl/",
+    "sources": [
+      "https://www.deminnaar.nl/",
+      "https://www.deminnaar.nl/over-ons/",
+      "https://www.deminnaar.nl/historie/"
+    ],
+    "coordinate_source": "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=Kleine+Rozenstraat+64+Groningen&fq=type%3Aadres&rows=1",
+    "year": 2026,
+    "updated_at": "2026-12-04",
+    "notes": [
+      "4 december 2026: op verzoek van Frits toegevoegd. Sindsjaar niet ingevuld: De Minnaar begon in 1996, na de afgesproken grens van 1995; historische voorgangers niet als oprichting van De Minnaar gepresenteerd. Gegevens afkomstig van eigen website; coördinaten BAG-adres via PDOK. Geen foto aangeleverd."
+    ]
   }
 ]
