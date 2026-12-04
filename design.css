@@ -403,3 +403,55 @@ nav { border-top:0; padding-top:0; }
  .stad-kop { margin-bottom:18px; gap:6px 14px; }
  .stad-kop h2 { font-size:34px; }
 }
+
+/* Homepage design review, December 2026. */
+.homepage .logo { margin-bottom:4px; }
+.homepage nav { padding-bottom:12px; }
+.homepage .homepage-fotogedeelte {
+ background-image:linear-gradient(rgba(250,248,243,.28),rgba(250,248,243,.28)),url("papeneiland-homepage.jpg");
+ padding-top:clamp(28px,4vh,48px); padding-bottom:32px;
+}
+.homepage .homepage-fotogedeelte .stichting-missie { margin-bottom:24px; }
+.homepage .homepage-fotogedeelte h1 { margin:0 0 18px; }
+.homepage .homepage-fotogedeelte .site-search {
+ margin:0 auto; background:rgba(255,253,248,.96);
+ box-shadow:0 4px 20px rgba(48,40,30,.09); border:1px solid rgba(112,98,78,.15);
+}
+.homepage .homepage-aanmelden { margin:18px auto 0; }
+.homepage .aanmelden-knop { background:rgba(255,253,248,.9); color:#71372e; border:0; border-radius:3px; padding:5px 12px; min-height:0; font-size:14px; text-decoration:underline; text-underline-offset:3px; box-shadow:none; }
+.homepage .aanmelden-knop:hover { background:#fffdf8; color:#9e4136; }
+@media(max-width:700px) {
+ .homepage .homepage-fotogedeelte { padding:26px 20px; }
+ .homepage .homepage-fotogedeelte h1 { margin-bottom:16px; }
+ .homepage .homepage-fotogedeelte .stichting-missie { margin-bottom:22px; }
+}
+
+.homepage .site-search .zoek-aanmeld-verwijzing { margin:6px 0 0; font:400 14px/1.5 Arial,Helvetica,sans-serif; color:#45433d; text-align:left; }
+.homepage .zoek-aanmeld-verwijzing a { color:#9e4136; font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+
+/* Unified homepage search typography and mission emphasis. */
+.homepage .homepage-fotogedeelte h1.stichting-missie {
+ font-size:clamp(27px,2.4vw,36px); font-weight:400; line-height:1.4;
+ max-width:1120px; margin:0 auto 34px;
+}
+.homepage .site-search label,
+.homepage .site-search .zoek-kaart-verwijzing,
+.homepage .site-search .zoek-aanmeld-verwijzing {
+ font:400 14px/1.6 Arial,Helvetica,sans-serif; letter-spacing:normal;
+ color:#45433d; text-align:left;
+}
+.homepage .site-search .zoek-kaart-verwijzing { margin:20px 0 0; }
+.homepage .site-search .zoek-aanmeld-verwijzing { margin:6px 0 0; }
+.homepage .zoek-kaart-verwijzing a,
+.homepage .zoek-aanmeld-verwijzing a { font-weight:400; }
+@media(max-width:700px) {
+ .homepage .homepage-fotogedeelte h1.stichting-missie {font-size:23px;margin-bottom:28px;}
+}
+
+/* Clear search heading, with quiet supporting links. */
+.homepage .site-search label {font-weight:600;}
+.homepage .site-search .zoek-kaart-verwijzing,
+.homepage .site-search .zoek-aanmeld-verwijzing {font-weight:400;line-height:1.6;}
+.homepage .zoek-kaart-verwijzing a,
+.homepage .zoek-aanmeld-verwijzing a {color:#9e4136;font-weight:400;text-decoration:underline;text-underline-offset:3px;}
+
