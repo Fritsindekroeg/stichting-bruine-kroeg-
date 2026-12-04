@@ -1361,5 +1361,83 @@
       "26 november 2026: informatie over eigenaresse Mirella, het vaste personeel, tafelkleedjes en de bel boven de bar aangevuld op basis van door Frits aangeleverde informatie.",
       "26 november 2026: beschrijving vervangen door de volledige door Frits aangeleverde tekst."
     ]
+  },
+  {
+    "id": "dijkman",
+    "name": "Café Dijkman",
+    "address": "Oliemulderstraat 38",
+    "since": "1878",
+    "coords": [
+      53.21196239,
+      6.57699579
+    ],
+    "description": "Café Dijkman is een buurtcafé in de Oosterpoortwijk. De zaak begon in 1878 als kruidenierswinkel met proeflokaal en werd in 1920 een café met slijterij. Later werd de slijterij bij het café getrokken.\n\nDe inrichting heeft donkerbruine wanden met oude foto’s en tegeltjes, een kleine bar en een stamtafel. Op de tafels liggen Perzische kleedjes en in de hoek staat een jukebox. Veel vaste bezoekers komen er al tientallen jaren.",
+    "sources": [
+      "https://horecagroningen.nl/gelegenheid/cafe-dijkman/",
+      "https://www.sikkom.nl/grunngids/de-kroegentocht-cafe-dijkman-bestaat-146-jaar-gasten-komen-hier-soms-al-langer-dan-de-kastelein-zelf/155451118.html",
+      "https://www.oogtv.nl/2026/10/cafe-dijkman-op-de-dag-van-de-bruine-kroeg-dit-is-een-cafe-geen-kroeg/"
+    ],
+    "city": "Groningen",
+    "province": "Groningen",
+    "photo": null,
+    "year": 2026,
+    "updated_at": "2026-12-04",
+    "coordinate_source": "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=Oliemulderstraat%2038%20Groningen&fq=type%3Aadres&rows=1",
+    "notes": [
+      "4 december 2026: op verzoek van Frits toegevoegd; bronnen gecontroleerd, kaartpunt op BAG-adres via PDOK. Geen foto aangeleverd."
+    ]
+  },
+  {
+    "id": "singelier",
+    "name": "Café Singelier",
+    "address": "Coendersweg 44",
+    "since": null,
+    "coords": [
+      53.19955592,
+      6.58298545
+    ],
+    "website": "https://www.singelier.nl/",
+    "description": "Café Singelier is een buurtcafé in de wijk Helpman. In het pand aan de Coendersweg zit sinds 1977 een café; daarvoor was het een slijterij. De zaak droeg eerder de naam Coendersbar.\n\nSpeciaalbier en jenever nemen een vaste plaats in het assortiment in. In maart 2013 werd Singelier door het Genever Genootschap erkend als jenevercafé. De voormalige rookruimte is verbouwd tot een kleine ambachtelijke distilleerderij.",
+    "sources": [
+      "https://www.singelier.nl/WEBDrankenkaart2017.pdf",
+      "https://www.singelier.nl/distilleerderij.html",
+      "https://www.singelier.nl/contact.html",
+      "https://hooghoudt.nl/nieuws/jenever-wordt-weer-hip/"
+    ],
+    "notes": [
+      "Geen exact oprichtingsjaar voor Singelier ingevuld: 1977 betreft het café in het pand; de naam Singelier is later ontstaan.",
+      "4 december 2026: op verzoek van Frits toegevoegd; bronnen gecontroleerd, kaartpunt op BAG-adres via PDOK. Geen foto aangeleverd."
+    ],
+    "city": "Groningen",
+    "province": "Groningen",
+    "photo": null,
+    "year": 2026,
+    "updated_at": "2026-12-04",
+    "coordinate_source": "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=Coendersweg%2044%20Groningen&fq=type%3Aadres&rows=1"
+  },
+  {
+    "id": "wolthoorn",
+    "name": "Café Wolthoorn & Co",
+    "address": "Turftorenstraat 6",
+    "since": "1923",
+    "coords": [
+      53.21817495,
+      6.56169656
+    ],
+    "website": "https://cafewolthoorn.nl/",
+    "description": "Café Wolthoorn & Co bestaat sinds 1923 en is gevestigd aan de Turftorenstraat. In het interieur staan een biljart en antiek meubilair. Spiegels, affiches en oude bioscoopposters maken deel uit van de inrichting.\n\nKunst en poëzie hebben een vaste plaats in het café, met werk van onder anderen Olga Wiese, Jean Pierre Rawie en Driek van Wissen. Een van de tafeltjes is beschilderd door Jo van Dijk, lid van de Groninger kunstenaarsvereniging De Ploeg.",
+    "sources": [
+      "https://cafewolthoorn.nl/hetcafe/",
+      "https://cafewolthoorn.nl/contact/"
+    ],
+    "city": "Groningen",
+    "province": "Groningen",
+    "photo": null,
+    "year": 2026,
+    "updated_at": "2026-12-04",
+    "coordinate_source": "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=Turftorenstraat%206%20Groningen&fq=type%3Aadres&rows=1",
+    "notes": [
+      "4 december 2026: op verzoek van Frits toegevoegd; bronnen gecontroleerd, kaartpunt op BAG-adres via PDOK. Geen foto aangeleverd."
+    ]
   }
 ]
