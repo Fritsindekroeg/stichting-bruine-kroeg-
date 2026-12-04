@@ -52,7 +52,7 @@ form label { color:var(--ink); }
 input[type="text"], input[type="email"], textarea, select { background:white; border:1px solid var(--line); border-radius:4px; font-size:18px; }
 input[type="checkbox"], input[type="radio"] { accent-color:var(--green); }
 .footer-nav { margin:65px 0 5px; padding-top:25px; border-color:var(--line); }
-.footer-nav a { font-size:16px; font-weight:600; letter-spacing:.02em; color:#45433d; padding:10px 0; }
+.footer-nav a { font-size:14px; font-weight:600; letter-spacing:.025em; color:#45433d; padding:9px 0; }
 #naar-boven { background:var(--green); }
 @media(max-width:700px) {
  body { font-size:18px; }
@@ -72,7 +72,7 @@ input[type="checkbox"], input[type="radio"] { accent-color:var(--green); }
  .stad-regel-pijl { display:block !important; }
  .kroegen-uitleg { padding:12px 0 20px; }
  .cafe, form, .forum-box { padding:22px 18px; }
- .footer-nav a { font-size:15px; margin:3px 8px; }
+ .footer-nav a { font-size:13px; margin:3px 8px; }
  .intro-quote { margin-left:15px; margin-right:15px; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } * { transition:none !important; } }
