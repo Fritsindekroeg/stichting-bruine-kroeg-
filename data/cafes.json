@@ -1371,7 +1371,7 @@
       53.21196239,
       6.57699579
     ],
-    "description": "Café Dijkman is een buurtcafé in de Oosterpoortwijk. De zaak begon in 1878 als kruidenierswinkel met proeflokaal en werd in 1920 een café met slijterij. Later werd de slijterij bij het café getrokken.\n\nDe inrichting heeft donkerbruine wanden met oude foto’s en tegeltjes, een kleine bar en een stamtafel. Op de tafels liggen Perzische kleedjes en in de hoek staat een jukebox. Veel vaste bezoekers komen er al tientallen jaren.",
+    "description": "Café Dijkman is een buurtcafé in de Oosterpoortwijk, met een geschiedenis die teruggaat tot 1878. De zaak combineerde aanvankelijk een kruidenierswinkel met het schenken van drank. Later werd het een café met slijterij; het slijterijgedeelte werd vervolgens bij het café getrokken.\n\nDe naam herinnert aan de familie Dijkman, die het café generaties lang beheerde. Geert Dijkman nam de zaak over van zijn vader Willem, die zijn moeder was opgevolgd.\n\nDe inrichting heeft donkerbruine wanden met oude foto’s en tegeltjes, een kleine bar en een stamtafel. Op de tafels liggen Perzische kleedjes en in de hoek staat een jukebox. Veel vaste bezoekers komen er al tientallen jaren.",
     "sources": [
       "https://horecagroningen.nl/gelegenheid/cafe-dijkman/",
       "https://www.sikkom.nl/grunngids/de-kroegentocht-cafe-dijkman-bestaat-146-jaar-gasten-komen-hier-soms-al-langer-dan-de-kastelein-zelf/155451118.html",
@@ -1384,7 +1384,8 @@
     "updated_at": "2026-12-04",
     "coordinate_source": "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=Oliemulderstraat%2038%20Groningen&fq=type%3Aadres&rows=1",
     "notes": [
-      "4 december 2026: op verzoek van Frits toegevoegd; bronnen gecontroleerd, kaartpunt op BAG-adres via PDOK. Geen foto aangeleverd."
+      "4 december 2026: op verzoek van Frits toegevoegd; bronnen gecontroleerd, kaartpunt op BAG-adres via PDOK. Geen foto aangeleverd.",
+      "4 december 2026: aanvullingen gecontroleerd. Familiegeschiedenis bevestigd door Sikkom (2 mei 2024). Historische term proeflokaal vervangen door neutrale omschrijving; geen koppeling aan Drankwet of exacte interieurperiode toegevoegd."
     ]
   },
   {
@@ -1397,16 +1398,18 @@
       6.58298545
     ],
     "website": "https://www.singelier.nl/",
-    "description": "Café Singelier is een buurtcafé in de wijk Helpman. In het pand aan de Coendersweg zit sinds 1977 een café; daarvoor was het een slijterij. De zaak droeg eerder de naam Coendersbar.\n\nSpeciaalbier en jenever nemen een vaste plaats in het assortiment in. In maart 2013 werd Singelier door het Genever Genootschap erkend als jenevercafé. De voormalige rookruimte is verbouwd tot een kleine ambachtelijke distilleerderij.",
+    "description": "Café Singelier is een buurtcafé in de wijk Helpman. In het pand aan de Coendersweg zit sinds 1977 een café; daarvoor was het een slijterij. De zaak droeg eerder de naam Coendersbar.\n\nSpeciaalbier en jenever nemen een vaste plaats in het assortiment in. In maart 2013 werd Singelier door het Genever Genootschap erkend als jenevercafé. De voormalige rookruimte is verbouwd tot een kleine ambachtelijke distilleerderij. Daar worden eigen distillaten gemaakt met lokale grondstoffen.\n\nHet café organiseert ook livemuziek en pubquizzen.",
     "sources": [
       "https://www.singelier.nl/WEBDrankenkaart2017.pdf",
       "https://www.singelier.nl/distilleerderij.html",
       "https://www.singelier.nl/contact.html",
-      "https://hooghoudt.nl/nieuws/jenever-wordt-weer-hip/"
+      "https://hooghoudt.nl/nieuws/jenever-wordt-weer-hip/",
+      "https://discovergroningen.com/locatie/cafe-de-singelier/"
     ],
     "notes": [
       "Geen exact oprichtingsjaar voor Singelier ingevuld: 1977 betreft het café in het pand; de naam Singelier is later ontstaan.",
-      "4 december 2026: op verzoek van Frits toegevoegd; bronnen gecontroleerd, kaartpunt op BAG-adres via PDOK. Geen foto aangeleverd."
+      "4 december 2026: op verzoek van Frits toegevoegd; bronnen gecontroleerd, kaartpunt op BAG-adres via PDOK. Geen foto aangeleverd.",
+      "4 december 2026: aanvullingen gecontroleerd. Eigen distillaten met lokale grondstoffen, livemuziek en pubquiz bevestigd. Geen bewijs gevonden voor voorgestelde naamsverklaring, naam De Stoker, specifiek product Singelier Jenever of genoemde maaltijden; deze niet toegevoegd."
     ],
     "city": "Groningen",
     "province": "Groningen",
@@ -1425,10 +1428,12 @@
       6.56169656
     ],
     "website": "https://cafewolthoorn.nl/",
-    "description": "Café Wolthoorn & Co bestaat sinds 1923 en is gevestigd aan de Turftorenstraat. In het interieur staan een biljart en antiek meubilair. Spiegels, affiches en oude bioscoopposters maken deel uit van de inrichting.\n\nKunst en poëzie hebben een vaste plaats in het café, met werk van onder anderen Olga Wiese, Jean Pierre Rawie en Driek van Wissen. Een van de tafeltjes is beschilderd door Jo van Dijk, lid van de Groninger kunstenaarsvereniging De Ploeg.",
+    "description": "Aan de Turftorenstraat opende in 1923 café-hotel-restaurant Het Bierhuis, de voorloper van Café Wolthoorn & Co. Het café kreeg in 1955 de naam van pachter Hendrik Johannes Wolthoorn. De naam Wolthoorn & Co wordt sinds 1980 gebruikt.\n\nHet café heeft een literaire en artistieke traditie en is een ontmoetingsplek na lezingen en andere literaire activiteiten. Kunst en poëzie hebben er een vaste plaats, met werk van onder anderen Olga Wiese, Jean Pierre Rawie en Driek van Wissen. Een van de tafeltjes is beschilderd door Jo van Dijk, lid van de Groninger kunstenaarsvereniging De Ploeg.\n\nHet klassieke biljart staat centraal in het café en wordt vrijwel dagelijks gebruikt. Antiek meubilair, spiegels, affiches en oude bioscoopposters maken deel uit van de inrichting.",
     "sources": [
       "https://cafewolthoorn.nl/hetcafe/",
-      "https://cafewolthoorn.nl/contact/"
+      "https://cafewolthoorn.nl/contact/",
+      "https://benohofman.nl/verhalen/drank-in-de-ellebogenbuurt1",
+      "https://noordwoord.nl/magazine/de-6-literaire-cafes-van-groningen/"
     ],
     "city": "Groningen",
     "province": "Groningen",
@@ -1437,7 +1442,8 @@
     "updated_at": "2026-12-04",
     "coordinate_source": "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=Turftorenstraat%206%20Groningen&fq=type%3Aadres&rows=1",
     "notes": [
-      "4 december 2026: op verzoek van Frits toegevoegd; bronnen gecontroleerd, kaartpunt op BAG-adres via PDOK. Geen foto aangeleverd."
+      "4 december 2026: op verzoek van Frits toegevoegd; bronnen gecontroleerd, kaartpunt op BAG-adres via PDOK. Geen foto aangeleverd.",
+      "4 december 2026: aanvullingen gecontroleerd. Historische naamsvolgorde volgens Beno Hofman toegevoegd; literaire ontmoetingsfunctie volgens NOORDWOORD en centrale rol biljart volgens eigen website. Geen bevestiging voor wijnhandel Wed. Wolthoorn, iconische krantenleestafel, eigen biljartvereniging of genoemde gerechten; niet opgenomen."
     ]
   },
   {
@@ -1447,7 +1453,7 @@
     "province": "Groningen",
     "address": "Kleine Rozenstraat 64",
     "since": null,
-    "description": "Café de Minnaar is een buurtcafé in de Hortusbuurt, vlak bij het Noorderplantsoen. Er is bediening aan tafel, een spelletjeskast en een terras onder de lindebomen. Het café organiseert onder meer pubquizzen, klaverjasavonden en livemuziek.\n\nDe locatie heeft een lange horecageschiedenis: in 1890 stond Renske Bart op nummer 66 geregistreerd als tapster. In 1929 werd het naastgelegen pand op nummer 64 bij het café getrokken. Later heette de zaak De Bascule. Floris en Larissa namen De Minnaar in oktober 2020 over.",
+    "description": "Café de Minnaar is een buurtcafé in de Hortusbuurt, vlak bij het Noorderplantsoen. Er is bediening aan tafel, een spelletjeskast en een terras onder de lindebomen. Het café organiseert onder meer pubquizzen, klaverjasavonden en livemuziek.\n\nDe locatie heeft een lange horecageschiedenis: in 1890 stond Renske Bart op nummer 66 geregistreerd als tapster. In 1929 werd het naastgelegen pand op nummer 64 bij het café getrokken. De zaak heette later De Bascule. Anja Wassenaar gaf het café vervolgens de naam De Minnaar en leidde het 24 jaar, voordat Floris en Larissa het in oktober 2020 overnamen.",
     "photo": null,
     "coords": [
       53.22283178,
@@ -1463,7 +1469,8 @@
     "year": 2026,
     "updated_at": "2026-12-04",
     "notes": [
-      "4 december 2026: op verzoek van Frits toegevoegd. Sindsjaar niet ingevuld: De Minnaar begon in 1996, na de afgesproken grens van 1995; historische voorgangers niet als oprichting van De Minnaar gepresenteerd. Gegevens afkomstig van eigen website; coördinaten BAG-adres via PDOK. Geen foto aangeleverd."
+      "4 december 2026: op verzoek van Frits toegevoegd. Sindsjaar niet ingevuld: De Minnaar begon in 1996, na de afgesproken grens van 1995; historische voorgangers niet als oprichting van De Minnaar gepresenteerd. Gegevens afkomstig van eigen website; coördinaten BAG-adres via PDOK. Geen foto aangeleverd.",
+      "4 december 2026: aanvullingen gecontroleerd. Chronologie De Bascule, Anja Wassenaar en overname 2020 verduidelijkt. Vermeende verwijzing naar Gerrit Krol niet overgenomen: eigen ontstaansverhaal van Anja Wassenaar noemt andere aanleiding."
     ]
   }
 ]
