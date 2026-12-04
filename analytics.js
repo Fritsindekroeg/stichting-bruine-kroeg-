@@ -94,7 +94,9 @@
     privacy.textContent = 'Privacy';
     footer.appendChild(privacy);
     footer.appendChild(settings);
-    document.body.appendChild(footer);
+    var mainFooter = document.querySelector('.footer-nav');
+    if (mainFooter) mainFooter.parentNode.insertBefore(footer, mainFooter.nextSibling);
+    else document.body.appendChild(footer);
     var choice = storedChoice();
     if (choice === 'yes') start();
     else if (!choice) banner.hidden = false;
