@@ -73,7 +73,7 @@
     banner.className = 'statistieken-keuze';
     banner.setAttribute('aria-label', 'Keuze voor bezoekersstatistieken');
     banner.hidden = true;
-    banner.innerHTML = '<div><p class="statistieken-titel">Bezoekersstatistieken</p><p>Mogen wij met Google Analytics meten hoe onze website wordt gebruikt? Na toestemming plaatsen we statistische cookies en delen we gebruiksgegevens met Google. U kunt uw keuze later wijzigen via Statistiekvoorkeuren onderaan de pagina. <a href="contact.html#bezoekersstatistieken">Meer informatie</a></p></div><div class="statistieken-acties"><button type="button" data-keuze="no">Weigeren</button><button type="button" data-keuze="yes">Toestaan</button></div>';
+    banner.innerHTML = '<div><p class="statistieken-titel">Bezoekersstatistieken</p><p>Mogen wij met Google Analytics meten hoe onze website wordt gebruikt? Na toestemming plaatsen we statistische cookies en delen we gebruiksgegevens met Google. U kunt uw keuze later wijzigen via Statistiekvoorkeuren onderaan de pagina. <a href="privacy.html#bezoekersstatistieken">Meer informatie</a></p></div><div class="statistieken-acties"><button type="button" data-keuze="no">Weigeren</button><button type="button" data-keuze="yes">Toestaan</button></div>';
     document.body.appendChild(banner);
     banner.querySelector('[data-keuze="no"]').addEventListener('click', function () { choose('no'); });
     banner.querySelector('[data-keuze="yes"]').addEventListener('click', function () { choose('yes'); });
@@ -88,6 +88,11 @@
     });
     var footer = document.createElement('div');
     footer.className = 'statistieken-voet';
+    var privacy = document.createElement('a');
+    privacy.href = 'privacy.html';
+    privacy.className = 'statistieken-privacy';
+    privacy.textContent = 'Privacy';
+    footer.appendChild(privacy);
     footer.appendChild(settings);
     document.body.appendChild(footer);
     var choice = storedChoice();

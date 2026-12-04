@@ -10,3 +10,7 @@
 .statistieken-instellingen { appearance:none; min-height:44px; padding:8px 12px; background:transparent; border:0; color:#555; text-decoration:underline; font:13px/1.5 Arial,Helvetica,sans-serif; font-weight:400; cursor:pointer; }
 .statistieken-keuze button:focus-visible, .statistieken-instellingen:focus-visible, .statistieken-keuze a:focus-visible { outline:2px solid #333; outline-offset:3px; }
 @media(max-width:700px) { .statistieken-keuze { bottom:8px; left:8px; right:8px; padding:16px; flex-direction:column; align-items:stretch; gap:14px; } .statistieken-acties button { flex:1; } }
+
+.statistieken-voet { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:0 12px; }
+.statistieken-privacy { display:inline-flex; align-items:center; box-sizing:border-box; min-height:44px; margin:0; padding:8px 12px; color:#555; text-decoration:underline; font:13px/1.5 Arial,Helvetica,sans-serif; font-weight:400; }
+.statistieken-privacy:focus-visible { outline:2px solid #333; outline-offset:3px; }
